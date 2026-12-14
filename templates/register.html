@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="card">
+
+    <h2>Student Registration</h2>
+
+    <input
+        type="text"
+        id="student_id"
+        placeholder="Enter Student ID"
+    >
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Student Name"
+    >
+
+    <video id="video" autoplay playsinline></video>
+
+    <canvas id="canvas" hidden></canvas>
+
+    <button class="btn" onclick="startCamera()">
+        Start Camera
+    </button>
+
+    <button class="btn" onclick="registerStudent()">
+        Register Face
+    </button>
+
+    <p id="message"></p>
+
+</section>
+
+<script src="/static/camera.js"></script>
+
+{% endblock %}

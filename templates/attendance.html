@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="card">
+
+    <h2>Face Recognition Attendance</h2>
+
+    <video id="video" autoplay playsinline></video>
+
+    <canvas id="canvas" hidden></canvas>
+
+    <button class="btn" onclick="startCamera()">
+        Start Camera
+    </button>
+
+    <button class="btn" onclick="markAttendance()">
+        Recognise and Mark Attendance
+    </button>
+
+    <p id="message"></p>
+
+</section>
+
+<section class="card">
+
+    <h2>Today's Attendance</h2>
+
+    <button class="btn" onclick="loadAttendance()">
+        Refresh Attendance
+    </button>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+
+        <tbody id="attendanceTable"></tbody>
+
+    </table>
+
+</section>
+
+<script src="/static/camera.js"></script>
+
+<script>
+    loadAttendance();
+</script>
+
+{% endblock %}

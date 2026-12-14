@@ -1,0 +1,6 @@
+Flask
+deepface
+opencv-python
+numpy
+tf-keras
+gunicorn
